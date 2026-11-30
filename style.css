@@ -270,3 +270,33 @@ audio {
 	border: 0;
 
 }
+
+.next-page {
+  position: fixed;
+
+  top: 43px;
+  right: -3px;
+
+  background: rgba(0,0,0,0.6);
+  color: white;
+
+  border: 1px solid white;
+
+  font-family: monospace;
+  font-size: 12px;
+
+  padding: 4px 8px;
+
+  z-index: 999;
+
+  cursor: pointer;
+}
+
+.next-page a {
+  color: white;
+  text-decoration: none;
+}
+
+.post {
+  scroll-margin-top: 12px;
+}

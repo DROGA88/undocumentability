@@ -6,6 +6,12 @@ var observer = new IntersectionObserver(function(entries) {
 
     if (entry.isIntersecting) {
 
+      // Load the poster only when the video approaches the viewport
+      if (video.dataset.poster) {
+        video.poster = video.dataset.poster;
+        delete video.dataset.poster;
+      }
+
       video.play();
 
     } else {
