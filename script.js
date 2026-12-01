@@ -4,21 +4,21 @@ var observer = new IntersectionObserver(function(entries) {
 
     var video = entry.target;
 
-    if (entry.isIntersecting) {
+  if (entry.isIntersecting) {
 
-      // Load the poster only when the video approaches the viewport
-      if (video.dataset.poster) {
-        video.poster = video.dataset.poster;
-        delete video.dataset.poster;
-      }
+  // Load the poster only when the video approaches the viewport
+  if (video.dataset.poster) {
+    video.poster = video.dataset.poster;
+    delete video.dataset.poster;
+  }
 
-      video.play();
+  video.play();
 
-    } else {
+} else {
 
-      video.pause();
+  video.pause();
 
-    }
+}
 
   });
 
