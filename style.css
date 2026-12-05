@@ -300,3 +300,7 @@ audio {
 .post {
   scroll-margin-top: 12px;
 }
+
+#temporary-disable {
+  display: none;
+}
