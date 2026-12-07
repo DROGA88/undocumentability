@@ -23,6 +23,8 @@ var observer = new IntersectionObserver(function(entries) {
 });
 
 var posts = document.querySelectorAll(".post");
+var globalSound = false;
+
 
 posts.forEach(function(post) {
 
@@ -35,22 +37,17 @@ posts.forEach(function(post) {
 
     button.addEventListener("click", function() {
 
-      if (video.muted) {
+  globalSound = !globalSound;
 
-        video.muted = false;
-        video.volume = 1;
-        video.play();
+  document.querySelectorAll(".post video").forEach(function(v) {
+    v.muted = !globalSound;
+  });
 
-        button.textContent = "mute";
+  document.querySelectorAll(".sound-toggle").forEach(function(b) {
+    b.textContent = globalSound ? "mute" : "sound";
+  });
 
-      } else {
-
-        video.muted = true;
-
-        button.textContent = "sound";
-      }
-
-    });
+});
 
   }
 
